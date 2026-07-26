@@ -1,6 +1,5 @@
 # Maven
 backend/**/target/
-backend/.idea/
 *.iml
 
 # Node
@@ -12,6 +11,6 @@ frontend/dist/
 *.log
 .env.local
 .run/
-.idea
-.vscode
-.cursor
+.idea/
+.vscode/
+.cursor/
