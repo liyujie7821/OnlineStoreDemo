@@ -12,3 +12,6 @@ frontend/dist/
 *.log
 .env.local
 .run/
+.idea
+.vscode
+.cursor
