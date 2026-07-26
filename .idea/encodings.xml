@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/backend/deploy/platform-monolith/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/account-service/adapter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/account-service/app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/account-service/client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/account-service/domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/account-service/infrastructure/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/account-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/account-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/inventory-service/adapter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/inventory-service/app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/inventory-service/client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/inventory-service/domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/inventory-service/infrastructure/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/inventory-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/inventory-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/order-service/adapter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/order-service/app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/order-service/client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/order-service/domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/order-service/infrastructure/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/order-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/order-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/settlement-service/adapter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/settlement-service/app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/settlement-service/client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/settlement-service/domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/settlement-service/infrastructure/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/settlement-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/services/settlement-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/shared/common-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/shared/platform-spi/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/shared/platform-starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/backend/store-server/src/main/java" charset="UTF-8" />
+    <file url="file://$USER_HOME$/repository/org/springframework/boot/spring-boot-starter-parent/3.2.5/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

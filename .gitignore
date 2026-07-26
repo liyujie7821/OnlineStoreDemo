@@ -1,0 +1,14 @@
+# Maven
+backend/**/target/
+backend/.idea/
+*.iml
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+*.log
+.env.local
+.run/

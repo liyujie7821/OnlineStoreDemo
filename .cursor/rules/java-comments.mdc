@@ -1,0 +1,37 @@
+---
+description: Java 代码须补充简体中文 Javadoc 注释（与现有模块风格一致，全局生效）
+globs: backend/**/*.java
+alwaysApply: true
+---
+
+# Java 简体中文注释规范
+
+新增或修改 Java 代码时，须与项目现有风格一致，补充简体中文注释：
+
+## 必须注释
+
+- **类**：说明职责、关键设计（如乐观锁、幂等策略）
+- **public / protected 方法**：说明用途、参数、返回值、抛出的业务异常
+- **private 方法**：若含非显而易见的业务逻辑（重试、幂等、并发控制），须简要说明
+- **字段**：常量、注入依赖、领域关键属性（如 `version`）
+
+## 示例
+
+```java
+/**
+ * 扣减用户余额（供订单支付等内部调用）。
+ * <p>
+ * JVM 锁串行化同一用户账户；{@code @Version} 冲突时由 {@link VersionedRetry} 自动重试。
+ * </p>
+ */
+@Transactional
+public void debitUser(Long userId, BigDecimal amount, String reason, String bizRef) { ... }
+
+/** 插入唯一键冲突时转更新，{@code insertRecovery=true} 允许 version 为空 */
+private void updateAccount(UserAccountPO existing, UserAccount account, boolean insertRecovery) { ... }
+```
+
+## 单元测试
+
+- 测试类说明被测类与覆盖范围
+- 每个 `@Test` 方法上方一行中文说明场景与预期
